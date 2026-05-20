@@ -5,7 +5,7 @@ I'm a final-year Computer Engineering student focused on backend development, sc
 I mainly work with **Java Spring Boot**, **.NET**, **RESTful APIs**, **JWT authentication**, **relational databases**, and **Docker-based deployment**.  
 I enjoy building real-world applications that combine backend architecture, mobile clients, AI services, and third-party integrations.
 
-## 🚀 What I Focus On
+##  What I Focus On
 
 - Backend development with Java Spring Boot and .NET
 - RESTful API design and authentication systems
@@ -14,7 +14,7 @@ I enjoy building real-world applications that combine backend architecture, mobi
 - Docker, deployment, and production-oriented project structure
 - Clean architecture, layered systems, and API integrations
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 **Languages:** Java, C#, Python, C++, TypeScript  
 **Backend:** Spring Boot, .NET Web API, FastAPI  
@@ -23,7 +23,7 @@ I enjoy building real-world applications that combine backend architecture, mobi
 **Tools:** Docker, Git, GitHub, Railway, Postman  
 **Concepts:** REST APIs, JWT, Caching, Layered Architecture, Background Jobs, API Integration
 
-## 📌 Featured Projects
+##  Featured Projects
 
 ### NutRise – Nutrition & Fitness Tracking App
 A full-stack mobile application for nutrition, water, and workout tracking.  
