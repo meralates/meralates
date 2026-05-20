@@ -23,18 +23,6 @@ I enjoy building real-world applications that combine backend architecture, mobi
 **Tools:** Docker, Git, GitHub, Railway, Postman  
 **Concepts:** REST APIs, JWT, Caching, Layered Architecture, Background Jobs, API Integration
 
-##  Featured Projects
-
-### NutRise – Nutrition & Fitness Tracking App
-A full-stack mobile application for nutrition, water, and workout tracking.  
-Built with **Spring Boot**, **MySQL**, **JWT**, **Docker**, **Railway**, and **React Native Expo**.
-
-### AI-Powered Travel Assistant
-An AI-based trip planning application using **.NET**, **PostgreSQL**, **Redis caching**, and external APIs for location and weather data.
-
-### AI-Powered Personalized Podcast Platform
-A graduation project using a polyglot architecture with **.NET**, **Python FastAPI**, **React Native**, **Redis**, and asynchronous background processing.
-
 ## 📫 Contact
 
 - LinkedIn: https://www.linkedin.com/in/meralates/
