@@ -1,29 +1,75 @@
 # Hi, I'm Meral Ateş 👋
 
-I'm a final-year Computer Engineering student focused on backend development, scalable API design, and production-oriented software systems.
+I'm a Computer Engineering graduate and a Backend Developer focused on building scalable, reliable, and production-ready software systems.
 
-I mainly work with **Java Spring Boot**, **.NET**, **RESTful APIs**, **JWT authentication**, **relational databases**, and **Docker-based deployment**.  
-I enjoy building real-world applications that combine backend architecture, mobile clients, AI services, and third-party integrations.
+I primarily work with **Java Spring Boot** and **ASP.NET Core**, developing backend architectures, RESTful APIs, AI-integrated applications, and asynchronous processing systems.
 
-##  What I Focus On
+I have hands-on experience in backend development through professional internships and independently developed projects, covering the entire software development lifecycle — from system design and implementation to testing and production deployment.
 
-- Backend development with Java Spring Boot and .NET
-- RESTful API design and authentication systems
-- Relational database design with MySQL and PostgreSQL
-- AI-integrated applications and background processing
-- Docker, deployment, and production-oriented project structure
-- Clean architecture, layered systems, and API integrations
+I'm particularly interested in **backend engineering, system design, AI integration, and AI-assisted software development.**
 
-##  Tech Stack
+## 🎯 What I Focus On
 
-**Languages:** Java, C#, Python, C++, TypeScript  
-**Backend:** Spring Boot, .NET Web API, FastAPI  
-**Databases:** MySQL, PostgreSQL, Redis  
-**Mobile & Frontend:** React Native, Expo, React  
-**Tools:** Docker, Git, GitHub, Railway, Postman  
-**Concepts:** REST APIs, JWT, Caching, Layered Architecture, Background Jobs, API Integration
+- Backend development with Java Spring Boot and ASP.NET Core
+- RESTful API design, authentication, and authorization
+- Scalable backend architectures and relational database design
+- AI-powered applications and LLM integrations
+- Asynchronous processing, message queues, and background jobs
+- Caching and application performance
+- Docker, containerization, and production deployment
+- Software testing, debugging, and code quality
+- AI-assisted development workflows
 
-## 📫 Contact
+## 🛠️ Tech Stack
 
-- LinkedIn: https://www.linkedin.com/in/meralates/
-- Email: meralates0@outlook.com
+**Languages:** Java, C#, Python, TypeScript, C++, SQL
+
+**Backend:** Spring Boot, Spring Security, ASP.NET Core, FastAPI
+
+**Databases & Caching:** PostgreSQL, MySQL, Redis
+
+**Messaging & Background Processing:** RabbitMQ, Hangfire
+
+**Frontend & Mobile:** React, React Native, Expo
+
+**DevOps & Tools:** Docker, Docker Compose, Git, GitHub, Railway, Postman
+
+**AI & Development Tools:** LLM Integration, OpenRouter, Claude, OpenAI Codex
+
+**Architecture & Concepts:** REST APIs, JWT, Layered Architecture, Modular Architecture, Asynchronous Processing, Caching, API Integration
+
+## 🚀 Featured Projects
+
+### NutRise
+An AI-powered nutrition and fitness mobile application featuring personalized reports, asynchronous AI processing, and automated background tasks.
+
+**Tech:** Java 21, Spring Boot, FastAPI, RabbitMQ, MySQL, React Native, Docker
+
+### CareerPilot AI
+An AI-powered career management platform featuring job matching, CV optimization, professional networking, skill development, and personalized career planning.
+
+### AIventure
+An AI-integrated application combining backend services, asynchronous background processing, caching, and mobile development.
+
+**Tech:** ASP.NET Core, FastAPI, PostgreSQL, Redis, Hangfire, React Native
+
+## 💼 Professional Experience
+
+- Backend Development — ID3 Software
+- Backend Development — Tora Petrol
+- ERP & Database Systems — Mikromax
+
+## 🌱 Currently Exploring
+
+- Advanced backend engineering and system design
+- Distributed systems and event-driven architecture
+- AI-native software development
+- Real-time communication and multiplayer systems
+- Cloud infrastructure and DevOps practices
+
+## 📫 Let's Connect
+
+- **LinkedIn:** [Meral Ateş](https://www.linkedin.com/in/meralates/)
+- **Email:** meralates0@outlook.com
+
+Open to Backend Developer and Software Engineer opportunities.
