@@ -22,7 +22,7 @@ I'm particularly interested in **backend engineering, system design, AI integrat
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java, C#, Python, TypeScript, C++, SQL
+**Languages:** Java, C#, Python, TypeScript
 
 **Backend:** Spring Boot, Spring Security, ASP.NET Core, FastAPI
 
