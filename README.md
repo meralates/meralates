@@ -37,35 +37,7 @@ I'm particularly interested in **backend engineering, system design, AI integrat
 **AI & Development Tools:** LLM Integration, OpenRouter, Claude, OpenAI Codex
 
 **Architecture & Concepts:** REST APIs, JWT, Layered Architecture, Modular Architecture, Asynchronous Processing, Caching, API Integration
-
-## 🚀 Featured Projects
-
-### NutRise
-An AI-powered nutrition and fitness mobile application featuring personalized reports, asynchronous AI processing, and automated background tasks.
-
-**Tech:** Java 21, Spring Boot, FastAPI, RabbitMQ, MySQL, React Native, Docker
-
-### CareerPilot AI
-An AI-powered career management platform featuring job matching, CV optimization, professional networking, skill development, and personalized career planning.
-
-### AIventure
-An AI-integrated application combining backend services, asynchronous background processing, caching, and mobile development.
-
-**Tech:** ASP.NET Core, FastAPI, PostgreSQL, Redis, Hangfire, React Native
-
-## 💼 Professional Experience
-
-- Backend Development — ID3 Software
-- Backend Development — Tora Petrol
-- ERP & Database Systems — Mikromax
-
-## 🌱 Currently Exploring
-
-- Advanced backend engineering and system design
-- Distributed systems and event-driven architecture
-- AI-native software development
-- Real-time communication and multiplayer systems
-- Cloud infrastructure and DevOps practices
+s, Hangfire, React Native
 
 ## 📫 Let's Connect
 
